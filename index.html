@@ -405,6 +405,19 @@ section.lp { background: #1E3370; }
 .vid-src { font-size: var(--fs-small); line-height: 1.35; font-weight: 500; color: var(--soft); }
 .vid-src a { color: var(--mint-deep); font-weight: 700; text-decoration: none; }
 
+/* QR quiet zone: 4 modules of white around every code so phone cameras lock on */
+svg[aria-label$="QR 코드"] { box-sizing: content-box; padding: 22px; background: #FFFFFF; border-radius: 10px; flex-shrink: 0; }
+
+#install .site-qr svg { width: 240px; height: 240px; padding: 24px; }
+.thanks-qr .qr-card svg { width: 180px; height: 180px; padding: 16px; }
+.thanks-qr .qr-card { padding: 16px 18px 16px 14px; gap: 16px; }
+.thanks-qr .qr-label { font-size: 30px; }
+.thanks-qr .qr-url { font-size: 19px; white-space: nowrap; letter-spacing: -0.3px; }
+.thanks-qr .qr-note { font-size: 22px; }
+.thanks .thanks-img { width: 330px !important; height: 360px !important; }
+.thanks .thanks-h { font-size: 80px; }
+.thanks { padding: 64px 128px 64px; }
+
 /* per-slide fit: fills each slide */
 #team { --k: 1.12; }
 #order { --k: 1.30; }
@@ -413,7 +426,6 @@ section.lp { background: #1E3370; }
 #types { --k: 1.12; }
 #size { --k: 1.14; }
 #howto { --k: 1.22; }
-#install { --k: 1.10; }
 #panel { --k: 1.12; }
 #watch { --k: 1.18; }
 #watch-key { --k: 1.35; }
